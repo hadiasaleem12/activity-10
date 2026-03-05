@@ -1,0 +1,27 @@
+body {
+    font-family:'arial';
+    background-color: aquamarine;
+    color: darkkhaki;
+}
+h1 {
+    color: dodgerblue;
+}
+a {
+    color: hotpink;
+}
+a:hover{
+    color: red;
+}
+ul>li {
+    font-weight: bold;
+}
+ul li:nth-child(2) {
+    color: blue;
+}
+ul li-before {
+    content:🚀;
+}
+p::first-letter {
+    font-size: 200%;
+    color: red;
+}
